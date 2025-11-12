@@ -1,0 +1,9 @@
+package enums;
+
+public enum TesteMolecularRapidoTb {
+    DETECTAVEL_SENSIVEL_RIFAMPICINA,
+    DETECTAVEL_RESISTENTE_RIFAMPICINA,
+    NAO_DETECTAVEL,
+    INCONCLUSIVO,
+    NAO_REALIZADO
+}

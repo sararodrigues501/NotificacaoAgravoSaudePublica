@@ -1,0 +1,17 @@
+package enums;
+
+public enum PrincipalAtividade {
+    AGRICULTURA,
+    PECUARIA,
+    DOMESTICA,
+    TURISMO,
+    GARIMPAGEM,
+    EXPLORACAO_VEGETAL,
+    CACA_PESCA,
+    CONST_ESTRAD_BARRAGENS,
+    MINERACAO,
+    VIAJANTE,
+    MOTORISTA,
+    OUTROS,
+    IGNORADO
+}

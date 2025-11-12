@@ -1,0 +1,13 @@
+package enums;
+
+public enum ModoEntrada {
+    CASO_NOVO,
+    TRANS_MESMO_MUNICIPIO,
+    TRANS_OUTRO_MUN,
+    TRANS_OUTRO_ESTADO,
+    TRANS_OUTRO_PAIS,
+    RECIDIVA,
+    OUTROS_REINGRESSOS,
+    IGNORADO
+
+}

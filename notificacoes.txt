@@ -1,0 +1,10 @@
+=== NOTIFICAÇÃO REGISTRADA ===
+Doença: Malária
+Data da Notificação: 63654
+Paciente: SAEA
+Idade: 19
+Sexo: F
+Município: UTRSIEH
+Endereço: URE, 6438 - VBRU
+
+------------------------------
